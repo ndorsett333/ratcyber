@@ -1,0 +1,26 @@
+#windowBg,
+#loginform,
+.login form {
+  background: var(--ratcyber-bg-surface);
+  border: 1px solid var(--ratcyber-border-neon);
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.15);
+}
+
+body.login {
+  background: var(--ratcyber-bg-deep);
+  font-family: var(--ratcyber-font-stack);
+
+  h1 a {
+    filter: grayscale(100%) brightness(0.8) contrast(1.2);
+  }
+
+  .button-primary {
+    background: var(--ratcyber-accent-primary);
+    border-color: var(--ratcyber-accent-primary);
+    box-shadow: var(--ratcyber-glow-red);
+
+    &:hover {
+      box-shadow: 0 0 15px rgba(255, 0, 60, 0.7);
+    }
+  }
+}

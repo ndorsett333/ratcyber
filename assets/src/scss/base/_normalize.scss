@@ -1,0 +1,22 @@
+#wpcontent,
+#wpfooter,
+#adminmenumain,
+#adminmenu,
+#wpadminbar {
+  background-color: var(--ratcyber-bg-deep);
+}
+
+#wpcontent {
+  margin-left: 160px;
+}
+
+#adminmenu a {
+  color: var(--ratcyber-text-secondary);
+  font-family: var(--ratcyber-font-stack);
+  font-size: var(--ratcyber-base-size);
+}
+
+#adminmenu a:hover,
+#adminmenu a:focus {
+  color: var(--ratcyber-border-neon);
+}

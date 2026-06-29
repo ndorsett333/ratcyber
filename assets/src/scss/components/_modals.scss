@@ -1,0 +1,18 @@
+#TB_window,
+.wp-core-ui .media-modal {
+  background: var(--ratcyber-bg-surface);
+  border: 1px solid var(--ratcyber-border-neon);
+  box-shadow: 0 0 30px rgba(0, 240, 255, 0.2);
+
+  #TB_title,
+  .media-modal-header {
+    background: var(--ratcyber-bg-deep);
+    border-bottom: 1px solid var(--ratcyber-border-neon);
+    font-family: var(--ratcyber-font-stack);
+  }
+
+  #TB_closeAjaxWindow,
+  .media-modal-close {
+    color: var(--ratcyber-border-neon);
+  }
+}

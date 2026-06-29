@@ -1,0 +1,26 @@
+.nav-tab-wrapper,
+.wp-tab-bar {
+  border-bottom: 1px solid var(--ratcyber-border-neon);
+}
+
+.nav-tab {
+  background: var(--ratcyber-bg-surface);
+  color: var(--ratcyber-text-secondary);
+  border: 1px solid var(--ratcyber-border-subtle);
+  border-bottom: none;
+  font-family: var(--ratcyber-font-stack);
+  margin-right: 4px;
+
+  &:hover,
+  &:focus {
+    color: var(--ratcyber-border-neon);
+    background: rgba(0, 240, 255, 0.05);
+  }
+
+  &.nav-tab-active {
+    background: var(--ratcyber-bg-surface);
+    color: var(--ratcyber-border-neon);
+    border-bottom: 1px solid var(--ratcyber-bg-surface);
+    box-shadow: 0 -2px 0 var(--ratcyber-border-neon) inset;
+  }
+}

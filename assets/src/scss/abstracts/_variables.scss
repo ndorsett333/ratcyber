@@ -1,0 +1,33 @@
+:root {
+  --ratcyber-bg-deep: #050505;
+  --ratcyber-bg-surface: #0a0a0f;
+  --ratcyber-bg-surface-2: #0f0f1a;
+  --ratcyber-border-subtle: #1a1a2e;
+  --ratcyber-border-neon: #00f0ff;
+  --ratcyber-accent-primary: #ff003c;
+  --ratcyber-accent-secondary: #fcee0a;
+  --ratcyber-accent-success: #00ff41;
+  --ratcyber-text-primary: #e0e0e0;
+  --ratcyber-text-secondary: #8a8a9b;
+  --ratcyber-glow-neon: 0 0 10px rgba(0, 240, 255, 0.4);
+  --ratcyber-glow-red: 0 0 10px rgba(255, 0, 60, 0.4);
+  --ratcyber-glow-green: 0 0 10px rgba(0, 255, 65, 0.4);
+  --ratcyber-font-stack: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Consolas', 'Courier New', monospace;
+  --ratcyber-base-size: 14px;
+  --ratcyber-line-height: 1.6;
+}
+
+[data-ratcyber-theme="magenta"] {
+  --ratcyber-border-neon: #ff00ff;
+  --ratcyber-glow-neon: 0 0 10px rgba(255, 0, 255, 0.4);
+}
+
+[data-ratcyber-theme="amber"] {
+  --ratcyber-border-neon: #fcee0a;
+  --ratcyber-glow-neon: 0 0 10px rgba(252, 238, 10, 0.4);
+}
+
+[data-ratcyber-theme="green"] {
+  --ratcyber-border-neon: #00ff41;
+  --ratcyber-glow-neon: 0 0 10px rgba(0, 255, 65, 0.4);
+}

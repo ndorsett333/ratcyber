@@ -1,0 +1,20 @@
+{
+  "name": "ratcyber/admin-overhaul",
+  "description": "Cyberpunk admin theme overhaul for WordPress",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "RatCyber",
+      "email": "admin@ratcyber.local"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "RatCyber\\Admin\\Overhaul\\": "includes/"
+    }
+  },
+  "require-dev": {
+    "phpcompatibility/php-compatibility": "^9.3"
+  }
+}

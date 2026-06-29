@@ -1,0 +1,92 @@
+@mixin neon-focus($color: var(--ratcyber-border-neon)) {
+  box-shadow: 0 0 0 1px $color, var(--ratcyber-glow-neon);
+  outline: none;
+}
+
+@mixin scanlines($opacity: 0.08) {
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, $opacity) 2px,
+    rgba(0, 0, 0, $opacity) 4px
+  );
+  pointer-events: none;
+}
+
+@mixin terminal-prefix {
+  &::before {
+    content: '❯ ';
+    color: var(--ratcyber-border-neon);
+    font-family: var(--ratcyber-font-stack);
+  }
+}
+
+@mixin glitch-hover {
+  position: relative;
+
+  &::before,
+  &::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--ratcyber-bg-deep);
+    opacity: 0;
+  }
+
+  &:hover::before {
+    animation: glitch-anim-1 0.3s infinite linear alternate-reverse;
+    opacity: 0.8;
+  }
+
+  &:hover::after {
+    animation: glitch-anim-2 0.3s infinite linear alternate-reverse;
+    opacity: 0.8;
+  }
+}
+
+@keyframes glitch-anim-1 {
+  0% { clip-path: inset(20% 0 80% 0); transform: translate(-2px, 1px); }
+  20% { clip-path: inset(60% 0 10% 0); transform: translate(2px, -1px); }
+  40% { clip-path: inset(40% 0 50% 0); transform: translate(-2px, 2px); }
+  60% { clip-path: inset(80% 0 5% 0); transform: translate(2px, -2px); }
+  80% { clip-path: inset(10% 0 70% 0); transform: translate(-1px, 1px); }
+  100% { clip-path: inset(30% 0 50% 0); transform: translate(1px, -1px); }
+}
+
+@keyframes glitch-anim-2 {
+  0% { clip-path: inset(10% 0 60% 0); transform: translate(2px, -1px); }
+  20% { clip-path: inset(80% 0 5% 0); transform: translate(-2px, 2px); }
+  40% { clip-path: inset(30% 0 20% 0); transform: translate(2px, 1px); }
+  60% { clip-path: inset(50% 0 30% 0); transform: translate(-1px, -2px); }
+  80% { clip-path: inset(70% 0 10% 0); transform: translate(1px, 2px); }
+  100% { clip-path: inset(20% 0 50% 0); transform: translate(-2px, -1px); }
+}
+
+@mixin cyber-card {
+  background: var(--ratcyber-bg-surface);
+  border: 1px solid var(--ratcyber-border-subtle);
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid transparent;
+    border-image: linear-gradient(180deg, var(--ratcyber-border-neon) 0%, transparent 50%) 1;
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
+
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == sm {
+    @media (max-width: 600px) { @content; }
+  }
+  @if $breakpoint == md {
+    @media (max-width: 900px) { @content; }
+  }
+}

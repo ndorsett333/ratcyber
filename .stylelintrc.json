@@ -1,0 +1,12 @@
+{
+  "plugins": [],
+  "rules": {
+    "color-no-invalid-hex": true,
+    "comment-no-empty": true,
+    "declaration-block-no-duplicate-properties": true,
+    "no-duplicate-selectors": true,
+    "no-extra-semicolons": true,
+    "no-invalid-document-methods": true,
+    "rule-empty-line-before": "always"
+  }
+}

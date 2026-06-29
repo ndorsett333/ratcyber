@@ -1,0 +1,29 @@
+#wpadminbar {
+  background: rgba(5, 5, 5, 0.9) !important;
+  border-bottom: 1px solid var(--ratcyber-border-neon) !important;
+  height: 40px;
+  font-family: var(--ratcyber-font-stack);
+
+  > #wp-toolbar {
+    a {
+      color: var(--ratcyber-text-secondary);
+      font-size: 13px;
+
+      &:hover,
+      &:focus {
+        color: var(--ratcyber-border-neon);
+      }
+    }
+
+    li:hover > a,
+    li.focus > a {
+      color: var(--ratcyber-border-neon);
+      background: transparent;
+    }
+  }
+
+  .ab-submenu {
+    background: var(--ratcyber-bg-surface);
+    border: 1px solid var(--ratcyber-border-subtle);
+  }
+}

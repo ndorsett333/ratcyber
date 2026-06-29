@@ -1,0 +1,22 @@
+body {
+  font-family: var(--ratcyber-font-stack);
+  font-size: var(--ratcyber-base-size);
+  line-height: var(--ratcyber-line-height);
+  color: var(--ratcyber-text-primary);
+  background: var(--ratcyber-bg-deep);
+}
+
+#wpcontent h1,
+#wpcontent h2,
+#wpcontent h3,
+#wpcontent h4,
+#wpcontent h5,
+#wpcontent h6 {
+  font-family: var(--ratcyber-font-stack);
+  color: var(--ratcyber-text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+#wpcontent h1::before { content: 'root@admin:~# '; color: var(--ratcyber-text-secondary); font-size: 0.7em; vertical-align: middle; }
+#wpcontent h2::before { content: 'root@admin:~# '; color: var(--ratcyber-text-secondary); font-size: 0.7em; vertical-align: middle; }

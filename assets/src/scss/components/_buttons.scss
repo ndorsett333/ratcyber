@@ -1,0 +1,44 @@
+.button,
+button,
+input[type="submit"],
+input[type="button"],
+#adminmenu .wp-submit {
+  background: var(--ratcyber-bg-surface);
+  color: var(--ratcyber-text-primary);
+  border: 1px solid var(--ratcyber-border-neon);
+  font-family: var(--ratcyber-font-stack);
+  padding: 8px 16px;
+  transition: all 0.2s ease;
+  box-shadow: none;
+
+  &:hover {
+    border-color: var(--ratcyber-accent-primary);
+    box-shadow: var(--ratcyber-glow-neon);
+    color: #fff;
+  }
+
+  &:focus {
+    outline: 2px solid var(--ratcyber-border-neon);
+    outline-offset: 2px;
+  }
+
+  &.button-primary {
+    background: var(--ratcyber-accent-primary);
+    border-color: var(--ratcyber-accent-primary);
+    box-shadow: var(--ratcyber-glow-red);
+
+    &:hover {
+      box-shadow: 0 0 15px rgba(255, 0, 60, 0.7);
+    }
+  }
+
+  &.button-secondary {
+    background: transparent;
+    border-color: var(--ratcyber-accent-secondary);
+    color: var(--ratcyber-accent-secondary);
+
+    &:hover {
+      box-shadow: 0 0 10px rgba(252, 238, 10, 0.4);
+    }
+  }
+}

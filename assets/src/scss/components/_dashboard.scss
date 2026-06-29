@@ -1,0 +1,15 @@
+#dashboard-widgets .postbox,
+.meta-box-sortables .postbox {
+  @include cyber-card;
+  background: var(--ratcyber-bg-surface);
+  border: 1px solid var(--ratcyber-border-subtle);
+  border-radius: 0;
+
+  .hndle {
+    font-family: var(--ratcyber-font-stack);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-bottom: 1px solid var(--ratcyber-border-subtle);
+    color: var(--ratcyber-border-neon);
+  }
+}

@@ -1,0 +1,37 @@
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+input[type="url"],
+input[type="number"],
+select,
+textarea {
+  background: var(--ratcyber-bg-surface);
+  border: 1px solid var(--ratcyber-border-subtle);
+  color: var(--ratcyber-text-primary);
+  font-family: var(--ratcyber-font-stack);
+  border-radius: 0;
+  padding: 6px 10px;
+
+  &:focus {
+    border-color: var(--ratcyber-border-neon);
+    box-shadow: var(--ratcyber-glow-neon);
+    outline: none;
+  }
+
+  &::placeholder {
+    color: var(--ratcyber-text-secondary);
+    font-style: italic;
+  }
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--ratcyber-border-neon);
+}
+
+.wp-color-result {
+  border: 1px solid var(--ratcyber-border-subtle);
+  background: var(--ratcyber-bg-surface);
+  font-family: var(--ratcyber-font-stack);
+}

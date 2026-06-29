@@ -1,0 +1,13 @@
+.profile-wrap,
+#your-profile {
+  background: var(--ratcyber-bg-surface);
+  border: 1px solid var(--ratcyber-border-subtle);
+  padding: 20px;
+
+  h2,
+  h3 {
+    color: var(--ratcyber-border-neon);
+    font-family: var(--ratcyber-font-stack);
+    text-transform: uppercase;
+  }
+}

@@ -1,0 +1,20 @@
+.media-frame {
+  background: var(--ratcyber-bg-surface);
+  border: 1px solid var(--ratcyber-border-subtle);
+
+  .media-frame-title {
+    background: var(--ratcyber-bg-deep);
+    border-bottom: 1px solid var(--ratcyber-border-neon);
+    font-family: var(--ratcyber-font-stack);
+    text-transform: uppercase;
+  }
+
+  .attachment {
+    border: 1px solid var(--ratcyber-border-subtle);
+    background: var(--ratcyber-bg-surface-2);
+
+    &:hover {
+      border-color: var(--ratcyber-border-neon);
+    }
+  }
+}

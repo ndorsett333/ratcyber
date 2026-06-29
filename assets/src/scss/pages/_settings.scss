@@ -1,0 +1,26 @@
+.form-table {
+  border: 1px solid var(--ratcyber-border-subtle);
+  background: var(--ratcyber-bg-surface);
+
+  th {
+    color: var(--ratcyber-text-secondary);
+    font-family: var(--ratcyber-font-stack);
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+  }
+
+  td {
+    font-family: var(--ratcyber-font-stack);
+  }
+}
+
+.ratcyber-settings-wrap h1 {
+  color: var(--ratcyber-border-neon);
+
+  &::before {
+    content: 'root@admin:~# ';
+    color: var(--ratcyber-text-secondary);
+    font-size: 0.7em;
+  }
+}

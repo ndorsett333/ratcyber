@@ -1,0 +1,92 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: RatCyber Admin Overhaul 1.0.0\n"
+"Report-Msgid-Bugs-To: https://ratcyber.local\n"
+"Last-Translator: RatCyber <admin@ratcyber.local>\n"
+"Language-Team: RatCyber <admin@ratcyber.local>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Language: en_US\n"
+"X-Generator: WP-CLI 2.8.0\n"
+
+#: includes/class-settings.php
+msgid "RatCyber Settings"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Unauthorized access."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Main Settings"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Configure the RatCyber admin theme."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Theme Mode"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Force Dark Only"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Respect System Preference"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Enable Scanlines"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Enable Glitch Animations"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Enable CRT Vignette"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Accent Color"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Font Stack"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Monospace Only"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Monospace + Sans-serif"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Show System Info in Footer"
+msgstr ""
+
+#: includes/class-customizer.php
+msgid "RatCyber Admin"
+msgstr ""
+
+#: templates/dashboard-widget.php
+msgid "System Status"
+msgstr ""
+
+#: templates/dashboard-widget.php
+msgid "All systems operational."
+msgstr ""
+
+#: templates/dashboard-widget.php
+msgid "Memory:"
+msgstr ""
+
+#: ratcyber-admin-overhaul.php
+msgid "Cyberpunk admin theme overhaul with cyberdeck and Linux terminal aesthetics."
+msgstr ""

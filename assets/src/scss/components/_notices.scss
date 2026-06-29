@@ -1,0 +1,25 @@
+#wpbody-content .notice,
+#wpbody .notice {
+  background: var(--ratcyber-bg-surface);
+  border-left: 4px solid var(--ratcyber-border-neon);
+  color: var(--ratcyber-text-primary);
+  font-family: var(--ratcyber-font-stack);
+  border-radius: 0;
+  box-shadow: none;
+
+  p {
+    margin: 0.5em 0;
+  }
+
+  &.notice-error {
+    border-left-color: var(--ratcyber-accent-primary);
+  }
+
+  &.notice-warning {
+    border-left-color: var(--ratcyber-accent-secondary);
+  }
+
+  &.notice-success {
+    border-left-color: var(--ratcyber-accent-success);
+  }
+}

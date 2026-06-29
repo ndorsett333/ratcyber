@@ -1,0 +1,10 @@
+#wpcontent {
+  margin-left: 160px;
+  padding: 20px;
+}
+
+@media (max-width: 782px) {
+  #wpcontent {
+    margin-left: 0;
+  }
+}

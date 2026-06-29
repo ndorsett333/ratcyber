@@ -1,0 +1,35 @@
+.widefat,
+.wp-list-table {
+  border: 1px solid var(--ratcyber-border-subtle);
+  background: var(--ratcyber-bg-surface);
+
+  thead th,
+  tfoot th {
+    background: var(--ratcyber-bg-deep);
+    color: var(--ratcyber-text-secondary);
+    font-family: var(--ratcyber-font-stack);
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    border-bottom: 1px solid var(--ratcyber-border-neon);
+  }
+
+  tbody tr {
+    &:nth-child(odd) {
+      background: var(--ratcyber-bg-surface);
+    }
+    &:nth-child(even) {
+      background: var(--ratcyber-bg-surface-2);
+    }
+    &:hover {
+      background: rgba(0, 240, 255, 0.03);
+      box-shadow: inset 0 0 0 1px var(--ratcyber-border-neon);
+    }
+  }
+
+  td,
+  th {
+    border-color: var(--ratcyber-border-subtle);
+    font-family: var(--ratcyber-font-stack);
+  }
+}

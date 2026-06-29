@@ -1,0 +1,40 @@
+#adminmenu {
+  background: var(--ratcyber-bg-deep) !important;
+  border-right: 1px solid var(--ratcyber-border-neon) !important;
+
+  a {
+    color: var(--ratcyber-text-secondary);
+    font-family: var(--ratcyber-font-stack);
+    font-size: var(--ratcyber-base-size);
+    border-bottom: 1px solid var(--ratcyber-border-subtle);
+    transition: all 0.15s ease;
+
+    &:hover,
+    &:focus {
+      color: var(--ratcyber-border-neon);
+      background: rgba(0, 240, 255, 0.05);
+      box-shadow: inset 3px 0 0 var(--ratcyber-border-neon);
+    }
+  }
+
+  li.current a,
+  li.current {
+    color: var(--ratcyber-border-neon);
+    background: rgba(0, 240, 255, 0.08);
+    box-shadow: inset 3px 0 0 var(--ratcyber-border-neon);
+  }
+
+  .wp-submenu {
+    background: rgba(5, 5, 5, 0.95);
+    border-left: 1px solid var(--ratcyber-border-subtle);
+
+    a {
+      color: var(--ratcyber-text-secondary);
+      font-size: 0.9em;
+
+      &:hover {
+        color: var(--ratcyber-border-neon);
+      }
+    }
+  }
+}
