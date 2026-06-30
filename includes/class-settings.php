@@ -3,8 +3,6 @@ namespace RatCyber\Admin\Overhaul;
 
 defined( 'ABSPATH' ) || exit;
 
-use Singleton;
-
 class Settings {
 	use Singleton;
 

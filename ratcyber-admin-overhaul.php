@@ -23,6 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-activator.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-deactivator.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-security.php';
+require_once plugin_dir_path( __FILE__ ) . 'includes/traits/trait-singleton.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-settings.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-css-loader.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-js-loader.php';

@@ -27,10 +27,10 @@ class Customizer {
 		add_action( 'customize_preview_init', function () {
 			$debug = defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG;
 			$base  = plugin_dir_url( __DIR__ ) . 'assets/dist/';
-			$src   = $debug ? $base . 'css/admin.css' : $base . 'css/admin.min.css';
+			$src   = $debug ? $base . 'js/admin.js' : $base . 'js/admin.min.js';
 			wp_enqueue_script(
 				'ratcyber-customizer',
-				plugin_dir_url( __FILE__ ) . 'assets/dist/js/admin.min.js',
+				$src,
 				[ 'customize-preview', 'jquery' ],
 				'1.0.0',
 				true
