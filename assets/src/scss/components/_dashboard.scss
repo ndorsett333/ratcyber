@@ -13,3 +13,79 @@
     color: var(--ratcyber-border-neon);
   }
 }
+
+.welcome-panel {
+  @include cyber-card;
+  background: var(--ratcyber-bg-surface);
+  border: 1px solid var(--ratcyber-border-subtle);
+  box-shadow: none;
+  color: var(--ratcyber-text-primary);
+
+  &::before {
+    opacity: 0.2;
+  }
+}
+
+.welcome-panel-content {
+  padding: 2rem 2rem 1.5rem;
+  color: var(--ratcyber-text-primary);
+
+  h2,
+  h3 {
+    color: var(--ratcyber-text-primary);
+  }
+
+  p {
+    color: var(--ratcyber-text-secondary);
+  }
+
+  a {
+    color: var(--ratcyber-border-neon);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .welcome-panel-close {
+    color: var(--ratcyber-text-secondary);
+
+    &:hover,
+    &:focus {
+      color: var(--ratcyber-border-neon);
+    }
+  }
+}
+
+.welcome-panel .welcome-panel-column-container {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-top: 1px solid var(--ratcyber-border-subtle);
+  background: rgba(5, 7, 16, 0.9);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.welcome-panel-column {
+  margin: 0;
+  max-width: none;
+
+  p {
+    color: var(--ratcyber-text-secondary);
+  }
+}
+
+.welcome-panel .welcome-icon {
+  background: var(--ratcyber-bg-deep);
+  border: 1px solid var(--ratcyber-border-subtle);
+  color: var(--ratcyber-border-neon);
+}
+
+@include respond-to(sm) {
+  .welcome-panel-content {
+    padding: 1.25rem;
+  }
+
+  .welcome-panel-column-container {
+    padding: 1rem;
+  }
+}
